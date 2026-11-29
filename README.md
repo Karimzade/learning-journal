@@ -11,7 +11,7 @@ Open [demo.html](https://karimzade.github.io/learning-journal/demo.html). It is 
 - `video-guide.html`: outline for a five-minute video explaining three source files.
 - `media/forest-planner-mobile-demo.mp4`: the original week 3 phone recording, made before the calendar update.
 
-Reports are due on Friday, as requested in the assignment. The week date range continues to cover Monday through Sunday. Week 4 remains in progress until the author records the Aurea explanation video and adds actual learning notes and time spent. The Forest Planner native calendar check remains a separate week 3 follow-up.
+Reports are due on Friday, as requested in the assignment. The week date range continues to cover Monday through Sunday. Week 4 remains in progress until the author records the Aurea explanation video and adds personal learning notes. The author reports 10 hours for week 4, bringing the total for weeks 1–4 to 30 hours. The Forest Planner native calendar check remains a separate week 3 follow-up.
 
 ## Preview and publication
 
@@ -27,5 +27,5 @@ The public page must load without JavaScript errors, allow navigation between we
 
 ## Week 4: Aurea
 
-Week 4 now links to the author-proposed aurea-budget-planner repository. Its deliverables are `aurea-spec.html` and `aurea-video-guide.html`. The older Forest Planner specification and video guide are retained for reference. A new Aurea video does not automatically satisfy Sam’s separate request to explain three Forest Planner files. No new hours or personal learning claims have been invented.
+Week 4 now links to the author-proposed aurea-budget-planner repository. Its deliverables are `aurea-spec.html` and `aurea-video-guide.html`. The older Forest Planner specification and video guide are retained for reference. A new Aurea video does not automatically satisfy Sam’s separate request to explain three Forest Planner files. Week 4 records 10 hours as reported by the author; personal learning notes remain to be completed.
 

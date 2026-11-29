@@ -250,7 +250,7 @@ function renderReviewUpdate() {
 weeks[3].live = 'https://karimzade.github.io/aurea-budget-planner/';
 weeks[3].repo = 'https://github.com/Karimzade/aurea-budget-planner';
 weeks[3].status = 1;
-weeks[3].hours = '';
+weeks[3].hours = '10';
 for (const language of ['de', 'en', 'fa']) {
   Object.assign(weeks[3].text[language], {
     title: 'Aurea Budget Planner · Mini product',
@@ -258,14 +258,14 @@ for (const language of ['de', 'en', 'fa']) {
     learned: '',
     problems: 'Implementation notes: the existing source is nested in Aurea/. Publication must build from that folder. Hash routing and relative assets were configured for a GitHub Pages project URL so navigation and reloads do not need a server fallback.',
     prompts: 'The author proposed aurea-budget-planner for week 4 and asked Codex to integrate it into the learning journal under Sam’s requirements. This is a summary, not a verbatim prompt log.',
-    next: 'Verify the deployed application. Study the three selected files and record the five-minute Aurea explanation. Add actual learning notes, challenges/solutions and hours spent. Sam’s separate request to explain three Forest Planner files still needs a recording unless he accepts a substitution.',
-    other: 'Core features: monthly budgets, expense management, and calendar/day review. Specification: aurea-spec.html. Video outline: aurea-video-guide.html. The pre-existing project was supplied by the author; its original development time and tools are not inferred. The previous week 3 Forest Planner phone video is not an Aurea explanation video.'
+    next: 'Verify the deployed application. Study the three selected files and record the five-minute Aurea explanation. Add personal learning notes and challenges/solutions. Reported time for this project: 10 hours. Sam’s separate request to explain three Forest Planner files still needs a recording unless he accepts a substitution.',
+    other: 'Core features: monthly budgets, expense management, and calendar/day review. Specification: aurea-spec.html. Video outline: aurea-video-guide.html. The pre-existing project was supplied by the author; the author reports 10 hours for this project; its original development tools are not inferred. The previous week 3 Forest Planner phone video is not an Aurea explanation video.'
   });
 }
 function renderAureaUpdate() {
   const section = document.createElement('section');
   section.className = 'section review-update'; section.lang = 'en'; section.dir = 'ltr';
-  section.innerHTML = '<h3>Week 4 · Aurea Budget Planner</h3><p>A small product for individuals managing monthly spending. Its three core features are monthly budgets, expense management, and calendar/day review. Data stays in the current browser.</p><p>The existing project was supplied by the author. Codex reviewed the code, checked the build and tests, prepared GitHub Pages publication, and integrated the deliverables into this journal.</p><p><strong>In progress:</strong> deployment verification, the author’s actual learning report and hours, and the five-minute Aurea recording. The separate Forest Planner code explanation requested by Sam also remains pending unless he agrees to a substitution.</p><div class="links"><a href="aurea-spec.html">Aurea one-page specification (English)</a><a href="aurea-video-guide.html">Aurea five-minute video outline</a></div>';
+  section.innerHTML = '<h3>Week 4 · Aurea Budget Planner</h3><p>A small product for individuals managing monthly spending. Its three core features are monthly budgets, expense management, and calendar/day review. Data stays in the current browser.</p><p>The existing project was supplied by the author. Codex reviewed the code, checked the build and tests, prepared GitHub Pages publication, and integrated the deliverables into this journal.</p><p><strong>In progress:</strong> deployment verification, the author’s personal learning report and the five-minute Aurea recording. Reported time: 10 hours; total across weeks 1–4: 30 hours. The separate Forest Planner code explanation requested by Sam also remains pending unless he agrees to a substitution.</p><div class="links"><a href="aurea-spec.html">Aurea one-page specification (English)</a><a href="aurea-video-guide.html">Aurea five-minute video outline</a></div>';
   document.querySelector('#app article .links')?.after(section);
 }
 
