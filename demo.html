@@ -231,7 +231,8 @@ for (const language of ['de', 'en', 'fa']) {
   });
 }
 function renderReviewUpdate() {
-  if (![1,2,3].includes(selected)) return;
+  if (selected === 3) { renderAureaUpdate(); return; }
+  if (![1,2].includes(selected)) return;
   const section = document.createElement('section');
   section.className = 'section review-update';
   section.lang = 'en'; section.dir = 'ltr';
@@ -241,6 +242,30 @@ function renderReviewUpdate() {
     <p>These changes were implemented with Codex as a coding agent. Both project READMEs are now in English. Automated checks passed: 18 web tests and 6 mobile tests; the web build and Android, iOS and web bundle exports succeeded.</p>
     <p><strong>Still pending:</strong> physical-phone testing of the updated calendar and the five-minute video explaining three files. The existing week 3 phone recording predates the calendar update.</p>
     <div class="links"><a href="spec.html">One-page product specification (English)</a><a href="video-guide.html">Five-minute video outline (English)</a></div>`;
+  document.querySelector('#app article .links')?.after(section);
+}
+
+
+// Week 4 now uses the author's proposed Aurea project, not Forest Planner.
+weeks[3].live = 'https://karimzade.github.io/aurea-budget-planner/';
+weeks[3].repo = 'https://github.com/Karimzade/aurea-budget-planner';
+weeks[3].status = 1;
+weeks[3].hours = '';
+for (const language of ['de', 'en', 'fa']) {
+  Object.assign(weeks[3].text[language], {
+    title: 'Aurea Budget Planner · Mini product',
+    tasks: 'Build a small product solving a real-life problem. Deliver a one-page specification covering the user, exactly three core features and exclusions, a working first version, its link/repository and a five-minute product/code explanation video.',
+    learned: '',
+    problems: 'Implementation notes: the existing source is nested in Aurea/. Publication must build from that folder. Hash routing and relative assets were configured for a GitHub Pages project URL so navigation and reloads do not need a server fallback.',
+    prompts: 'The author proposed aurea-budget-planner for week 4 and asked Codex to integrate it into the learning journal under Sam’s requirements. This is a summary, not a verbatim prompt log.',
+    next: 'Verify the deployed application. Study the three selected files and record the five-minute Aurea explanation. Add actual learning notes, challenges/solutions and hours spent. Sam’s separate request to explain three Forest Planner files still needs a recording unless he accepts a substitution.',
+    other: 'Core features: monthly budgets, expense management, and calendar/day review. Specification: aurea-spec.html. Video outline: aurea-video-guide.html. The pre-existing project was supplied by the author; its original development time and tools are not inferred. The previous week 3 Forest Planner phone video is not an Aurea explanation video.'
+  });
+}
+function renderAureaUpdate() {
+  const section = document.createElement('section');
+  section.className = 'section review-update'; section.lang = 'en'; section.dir = 'ltr';
+  section.innerHTML = '<h3>Week 4 · Aurea Budget Planner</h3><p>A small product for individuals managing monthly spending. Its three core features are monthly budgets, expense management, and calendar/day review. Data stays in the current browser.</p><p>The existing project was supplied by the author. Codex reviewed the code, checked the build and tests, prepared GitHub Pages publication, and integrated the deliverables into this journal.</p><p><strong>In progress:</strong> deployment verification, the author’s actual learning report and hours, and the five-minute Aurea recording. The separate Forest Planner code explanation requested by Sam also remains pending unless he agrees to a substitution.</p><div class="links"><a href="aurea-spec.html">Aurea one-page specification (English)</a><a href="aurea-video-guide.html">Aurea five-minute video outline</a></div>';
   document.querySelector('#app article .links')?.after(section);
 }
 

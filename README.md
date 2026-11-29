@@ -1,6 +1,6 @@
 # Learning Journal
 
-A learning journal covering a personal website, the Forest Planner web app, its Expo mobile version, and a mini-product specification.
+A learning journal covering a personal website, the Forest Planner web app, its Expo mobile version, and Aurea Budget Planner as the week 4 mini-product.
 
 ## Public review page
 
@@ -24,3 +24,7 @@ Use a static HTTP server from this folder (for example VS Code Live Server) and 
 ## Validation and outstanding work
 
 The public page must load without JavaScript errors, allow navigation between weeks and languages, link to both project repositories, display the existing recording, and expose the English specification and recording outline. No five-minute recording is supplied yet. Historical first-person learning notes are not rewritten to claim unverified learning.
+
+## Week 4: Aurea
+
+Week 4 now links to the author-proposed aurea-budget-planner repository. Its deliverables are `aurea-spec.html` and `aurea-video-guide.html`. The older Forest Planner specification and video guide are retained for reference. A new Aurea video does not automatically satisfy Sam’s separate request to explain three Forest Planner files. No new hours or personal learning claims have been invented.
